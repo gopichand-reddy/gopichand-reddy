@@ -4,7 +4,7 @@
 
 [![My site, a resume you can query with SQL](images/preview.jpg)](https://gopichand-reddy.github.io/)
 
-**[Query my resume](https://gopichand-reddy.github.io/)** · **[Connect on LinkedIn](https://www.linkedin.com/in/gopi-reddy-marella)**
+**[Query my resume](https://gopichand-reddy.github.io/)** · **[Contact me](https://gopichand-reddy.github.io/#contact)**
 
 ## Projects
 
