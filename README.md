@@ -1,4 +1,4 @@
-<a href="https://gopichand-reddy.github.io/"><img src="images/banner.svg" width="820" alt="Gopi Chand Reddy, business data analyst. I find what changed, why, and what to do next."></a>
+<a href="https://gopichand-reddy.github.io/"><img src="images/banner.svg" width="820" alt="Gopi Chand Reddy, business data analyst. I read the story hidden in the numbers."></a>
 
 ### [Query my resume with SQL](https://gopichand-reddy.github.io/) · [Open a live dashboard](https://gopichand-reddy.github.io/operations-performance-dashboard/) · [Contact me](https://gopichand-reddy.github.io/#contact)
 
