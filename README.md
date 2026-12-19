@@ -1,30 +1,18 @@
-# Gopi Chand Reddy
+<a href="https://gopichand-reddy.github.io/"><img src="images/banner.svg" width="820" alt="Gopi Chand Reddy, business data analyst. I find what changed, why, and what to do next."></a>
 
-**Business data analyst** with 5+ years in software, healthcare and IT services. I use SQL, Python, Power BI and Tableau to find out what changed, why, and what to do next.
+### [Query my resume with SQL](https://gopichand-reddy.github.io/) · [Open a live dashboard](https://gopichand-reddy.github.io/operations-performance-dashboard/) · [Contact me](https://gopichand-reddy.github.io/#contact)
 
-[![My site, a resume you can query with SQL](images/preview.jpg)](https://gopichand-reddy.github.io/)
+5+ years in software, healthcare and IT services, most recently at **Adobe**, **Humana** and **HCLTech**.
 
-**[Query my resume](https://gopichand-reddy.github.io/)** · **[Contact me](https://gopichand-reddy.github.io/#contact)**
+**Analysis:** SQL, Python, A/B testing, segmentation, forecasting<br>
+**Dashboards:** Power BI, DAX, Tableau, Excel, Streamlit<br>
+**Data engineering:** Snowflake, SQL Server, Azure Data Factory, SSIS, Alteryx
 
 ## Projects
 
-| Project | Question it answers | Built with |
-|---|---|---|
-| [Operations dashboard](https://github.com/gopichand-reddy/operations-performance-dashboard) ([live](https://gopichand-reddy.github.io/operations-performance-dashboard/)) | What changed profit, and which plant needs help? | SQL, Python, JavaScript |
-| [Subscription analytics](https://github.com/gopichand-reddy/saas-subscription-analytics) | Who is about to cancel, and did the new onboarding work? | SQL, Python, SciPy, Streamlit |
-| [Healthcare claims](https://github.com/gopichand-reddy/healthcare-claims-analytics) | Which claims were paid wrongly? | SQL, Python |
-| [Demand forecasting](https://github.com/gopichand-reddy/inventory-demand-forecasting) | How much stock should each warehouse order? | SQL, Python, Excel |
+Select a card to see the code. These are personal projects built on synthetic data.
 
-These are personal projects built on synthetic data.
-
-## Experience
-
-```sql
-SELECT company, focus FROM experience ORDER BY started DESC;
-```
-
-| company | focus |
-|---|---|
-| Adobe | Churn, A/B testing, Power BI |
-| Humana | Claims, Tableau, HEDIS care gaps |
-| HCLTech | ETL, data quality, forecasting |
+<a href="https://github.com/gopichand-reddy/operations-performance-dashboard"><img src="images/operations.svg" width="405" alt="Operations dashboard: on-time delivery at the Tulsa plant fell from 93.4% to 80.9%"></a>
+<a href="https://github.com/gopichand-reddy/saas-subscription-analytics"><img src="images/subscriptions.svg" width="405" alt="Subscription analytics: the least active customers churn about 10 times as often as the most active"></a>
+<a href="https://github.com/gopichand-reddy/healthcare-claims-analytics"><img src="images/claims.svg" width="405" alt="Healthcare claims: $224,512 in payments flagged for review"></a>
+<a href="https://github.com/gopichand-reddy/inventory-demand-forecasting"><img src="images/demand.svg" width="405" alt="Demand forecasting: 22.6% forecast error, against 34.2% for repeating last year"></a>
